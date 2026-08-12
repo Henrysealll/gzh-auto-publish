@@ -1,0 +1,4 @@
+interface:
+  display_name: "公众号自动排版发布"
+  short_description: "gzh-design 排版后自动上传图片、建草稿、确认后发布"
+  default_prompt: "用 $gzh-auto-publish 把《文章.md》排版并创建公众号草稿"

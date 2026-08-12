@@ -1,0 +1,19 @@
+# 微信凭证与 token 缓存（切勿提交）
+.env
+.env.*
+!.env.example
+.token_cache.json
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# 编辑器与系统文件
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.log
